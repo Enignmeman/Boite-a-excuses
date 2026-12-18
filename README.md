@@ -24,16 +24,17 @@ Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrive
 
 | Fonctionnalité | Local | Production |
 |---|---|---|
-| F1 — Lister les excuses | | |
-| F2 — Ajouter une excuse | | |
-| F3 — Voter | | |
-| F5 — Dégainer une excuse | | |
-| F6 — Filtrer par catégorie | | |
-| F7 — Point de santé | | |
+| F1 — Lister les excuses | OK | |
+| F2 — Ajouter une excuse | OK | |
+| F3 — Voter | OK | |
+| F5 — Dégainer une excuse | OK | |
+| F6 — Filtrer par catégorie | OK | |
+| F7 — Point de santé | OK | |
 
 ## Réponses aux questions de la partie 1
 
-_À compléter._
+
+
 
 ## Capture : fusion bloquée par la CI
 
