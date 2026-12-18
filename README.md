@@ -6,8 +6,10 @@ TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 
 ## Équipe
 
-| Girres Alice | Rôle |
-| Mathieu Zoller |---|
+| Prenom Nom | Rôle |
+| --- | --- |
+| Mathieu Zoller | Proprio git |
+| Girres Alice | Collab git |
 
 ## Production
 
@@ -37,4 +39,4 @@ Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrive
 
 ## Capture : fusion bloquée par la CI
 
-_À compléter._
+https://github.com/Enignmeman/Boite-a-excuses/pull/5
