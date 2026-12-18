@@ -6,9 +6,8 @@ TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 
 ## Équipe
 
-| Nom | Rôle |
-|---|---|
-| | |
+| Girres Alice | Rôle |
+| Mathieu Zoller |---|
 
 ## Production
 
@@ -34,6 +33,8 @@ Pour chaque fonctionnalité : « conforme » ou « écart constaté » (décrive
 ## Réponses aux questions de la partie 1
 
 _À compléter._
+1. Les excuses sont toujours là car elles sont enregistrées dans le volume podman excuses-data.
+2. .env.local n'apparaît pas car il est ignoré dans .gitignore, .env.example est commité à la place.
 
 ## Capture : fusion bloquée par la CI
 
